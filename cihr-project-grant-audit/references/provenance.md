@@ -31,3 +31,15 @@ description: Audit non-RCT CIHR Project Grant applications and resubmissions for
 - Referenced companion file resolves in the repository.
 - Body reproduced from `main` at commit `cc9e8af`, which includes the Part H resubmission-closure workflow added in PR #3.
 - Page content imported in two passes because of length; both passes verified present.
+
+## Merge with cihr-protocol-audit (2026-11-28)
+
+- The former `cihr-protocol-audit` skill (RCT protocols) was merged into this skill so there is one CIHR audit skill. Its original copy is in this repository's git history before the merge commit.
+- RCT-specific content moved verbatim into `references/rct-parts-a-d.md`, `references/rct-parts-f-g-additions.md`, and `references/rct-headings.md` (formerly `references/cihr-rct-headings.md`). Its scripts moved to `scripts/run_audit.py` and `scripts/docx_tracked_changes.py`.
+- Content shared by both skills (Parts E, F core checks, reviewer-response closure, OOXML fix recipe, shared Quick Reference rows) is kept once, in this skill's existing text. The pull request that made the merge lists every dropped line with its reason.
+- Original cihr-protocol-audit frontmatter:
+
+```yaml
+name: cihr-protocol-audit
+description: Audit CIHR Project Grant RCT protocols and resubmissions for estimand, endpoint, analysis, reviewer-response closure, section compliance, feasibility, budget alignment, and terminology. Use when auditing, reviewing, responding to reviewers, or QCing a CIHR trial.
+```

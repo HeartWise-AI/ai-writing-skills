@@ -1,11 +1,11 @@
 ---
 name: cihr-project-grant-audit
-description: Audit non-RCT CIHR Project Grant applications and resubmissions for aim-method traceability, reviewer-response closure, cross-document consistency, feasibility, statistics, and terminology. Use when auditing, reviewing, responding to reviewers, or QCing a non-RCT CIHR grant.
+description: "Audit CIHR Project Grant applications and resubmissions, RCT protocols and non-RCT designs: aim-method traceability, estimand/endpoint/analysis coherence, reviewer-response closure, cross-document consistency, feasibility, budget alignment, statistics, terminology. Use when auditing, reviewing, QCing or responding to reviewers on a CIHR grant or trial protocol."
 metadata:
   notion_page_id: 3d10855e-87b6-81a9-892b-f9d8c6ae4e31
 ---
 
-# CIHR Project Grant Audit (Non-RCT)
+# CIHR Project Grant Audit
 
 ## Overview
 
@@ -14,6 +14,14 @@ Systematic audit of a CIHR Project Grant application for a non-RCT study (regist
 Non-RCT CIHR grants typically organize around **Specific Aims**, each with its own rationale, hypothesis, endpoints, and analysis plan — rather than the numbered RCT section structure (1.1–3.3). This audit is designed for that architecture.
 
 The audit has eight parts. Each part can surface issues that require either tracked changes (fixable problems) or comments (judgment calls).
+
+## Step 0: Decide RCT or non-RCT first
+
+Classify the application before any other step. It is an **RCT protocol** when it randomizes participants, providers, or sites and follows the CIHR mandatory RCT headings (1.1 to 3.3); everything else (registry, cohort, prediction model, biobank, AI/technology, observational) takes the non-RCT path. If unsure, see the non-RCT versus RCT table at the end of `references/parts-b-c-crossrefs-sections.md`.
+
+- **Non-RCT**: run Parts A to H below as written.
+- **RCT**: read `references/rct-parts-a-d.md` and use its Prerequisites and Parts A to D (objective-endpoint-analysis traceability with estimand, analysis population, sample-size and clustering checks; RCT cross-references; section compliance against `references/rct-headings.md`, including DSMB and randomization headings; trial budget alignment) in place of the non-RCT Prerequisites and Parts A to D. Then run Parts E and F below and Part H, adding the trial-specific checks, output checklist, and Quick Reference rows in `references/rct-parts-f-g-additions.md`. Part G (literature-methods alignment) applies to both paths.
+- For an RCT, `scripts/run_audit.py <plain_text_file> [--output audit_results.md]` runs the mechanical checks first (numbered-section cross-references, garbled text, duplicate fragments, abbreviations, arm naming, statistical method naming); it reads plain text and keys on numbered RCT headings, so on a non-RCT grant use only its Part E and F output.
 
 ## SBAR, clear communication, and version comparison
 
@@ -194,7 +202,7 @@ If no budget file is provided, list all protocol commitments that imply costs (p
 
 Scan the full document text for garbled text, missing spaces, duplicate fragments, and formatting errors.
 
-Before running Part E, read `references/parts-e-g-text-terms-literature.md` (Part E): detection patterns for garbled text, spacing, duplicates, references, and formatting.
+Before running Part E, read `references/parts-e-g-text-terms-literature.md` (Part E): detection patterns for garbled text, spacing, duplicates, references, and formatting. `scripts/run_audit.py` automates the garbled-text and duplicate-fragment scans (see Step 0).
 
 ## Part F: Terminology and Abbreviation Consistency
 
@@ -233,7 +241,7 @@ For the Part H output, read `references/part-h-resubmission.md` (H8): the resubm
 
 After completing the audit:
 
-Before writing any tracked change or comment into the .docx, read `references/applying-fixes-ooxml.md`: the body-swap serialization recipe and the comment XML steps.
+Before writing any tracked change or comment into the .docx, read `references/applying-fixes-ooxml.md`: the body-swap serialization recipe and the comment XML steps. `scripts/docx_tracked_changes.py` implements that recipe (`DocumentEditor` with `find_replace`, `add_comment`, `save`, `save_comments`, `add_author_to_people`; needs `lxml`); set its `date` argument to the audit date, since the default is fixed.
 
 ### Output Checklist
 
@@ -277,6 +285,6 @@ Save the audit results as a markdown checklist file alongside the document. Begi
 | Missing EDI discussion | Comment (note CIHR expectation) |
 | Missing adjudication plan for composite endpoint | Comment (flag which endpoints lack adjudication) |
 
-For how this non-RCT audit differs from the RCT audit, see `references/parts-b-c-crossrefs-sections.md` (last table); read it when unsure which checks apply to the design.
+For how the non-RCT path differs from the RCT path, see `references/parts-b-c-crossrefs-sections.md` (last table); read it when unsure which checks apply to the design. RCT-only Quick Reference rows are in `references/rct-parts-f-g-additions.md`.
 
 Provenance, rationale, original frontmatter, companion-file notes, and validation history are in `references/provenance.md`. Read it only when updating this skill.
