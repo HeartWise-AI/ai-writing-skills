@@ -90,6 +90,8 @@ ai-writing-skills/
 │       └── label_noise_sensitivity_template.md
 ├── manuscript-review/
 │   ├── SKILL.md
+│   ├── references/
+│   │   └── gate-details.md, length-gate-method.md, section-checklists.md, reviewer-patterns.md, provenance.md
 │   ├── scripts/
 │   │   └── typography_qc.py
 │   └── templates/
@@ -100,7 +102,15 @@ ai-writing-skills/
 ├── cihr-grant-writing/
 │   ├── SKILL.md
 │   └── references/
-│       └── APPENDICES.md
+│       ├── APPENDICES.md
+│       └── section-1-need.md, section-2-design.md, section-3-4-management-cross-cutting.md
+├── cihr-project-grant-audit/
+│   ├── SKILL.md
+│   ├── references/
+│   │   └── non-RCT parts, RCT parts (rct-*.md), OOXML recipe, provenance
+│   └── scripts/
+│       ├── run_audit.py
+│       └── docx_tracked_changes.py
 ├── cihr-format-compliance/
 │   ├── SKILL.md
 │   └── scripts/
@@ -112,6 +122,7 @@ ai-writing-skills/
 Each `SKILL.md` contains:
 - YAML frontmatter with `name` and `description`
 - Markdown body with full skill instructions
+- Pointers to `references/*.md` files, where long checklists live; the agent reads each one on demand, so copy or zip the whole skill directory, not `SKILL.md` alone
 
 ---
 

@@ -1,6 +1,6 @@
 # CONSORT Flow and Table 1 Denominator Template
 
-Use this template for any medical-AI manuscript with exclusions, linked datasets, multiple cohorts, or more than 20% of available data excluded.
+Use this template for any medical-AI manuscript with exclusions, linked datasets, or multiple cohorts.
 
 ## 1. Flow diagram data table
 
@@ -25,7 +25,7 @@ Use these rows to build Figure 1. Every branch needs a reason and count.
 |----------------|----------------------|----------------|------------------|-----------------------|
 | [n] | [n] | [n] | [0.0%] | yes/no |
 
-Rule: if excluded percent is greater than 20%, include a CONSORT-style flow diagram in the main manuscript or first supplement figure.
+Rule: if any available data is excluded, include a CONSORT-style flow diagram in the main manuscript or first supplement figure, and justify the excluded percent.
 
 ## 3. Unit of analysis statement
 
