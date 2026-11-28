@@ -20,7 +20,7 @@ Use this checklist after the section-level review. Keep it generic and apply it 
 
 ### 3. Prognostic and survival sub-studies
 
-- Flag prognostic claims as fragile when patient count is under 500, event count is under 100, median follow-up is under 12 months, or patients without follow-up are excluded rather than censored.
+- Report patient count, event count and median follow-up, and require the authors to justify that each is adequate for the stated prognostic objective. Flag prognostic claims as fragile when patients without follow-up are excluded rather than censored.
 - Require patient count, event count, median follow-up, maximum follow-up, and censoring approach in the main manuscript.
 - Decompose composite endpoints. Report hard endpoints such as death and myocardial infarction separately from softer endpoints such as revascularization.
 - Require inverse-probability-of-follow-up sensitivity analysis or worst-case imputation when follow-up is incomplete.
@@ -71,7 +71,7 @@ Use this checklist after the section-level review. Keep it generic and apply it 
 
 - Require sex-stratified and age-stratified model performance for every classification paper.
 - Add race, ethnicity, socioeconomic status, and disease-severity strata when available and appropriate.
-- If women represent less than 35% of the cohort, require a limitations sentence addressing underrepresentation and possible implications for non-obstructive disease, microvascular disease, and atypical presentations when clinically relevant.
+- Report the proportion of women in the cohort. If women are underrepresented relative to the target population, require a limitations sentence addressing underrepresentation and possible implications for non-obstructive disease, microvascular disease, and atypical presentations when clinically relevant.
 - Report interaction testing or explicitly state when the study is underpowered for subgroup interaction tests.
 
 ### 11. Statistical reporting and typography
@@ -100,7 +100,7 @@ Use this checklist after the section-level review. Keep it generic and apply it 
 
 - Require the G4 three-arm figure whenever the model is positioned as an addition to a standard assessment.
 - When several models or training-set sizes are compared, offer one figure of performance against development sample size or event count on a log x axis.
-- Require a CONSORT-style flow diagram when more than 20% of available data is excluded.
+- Require a CONSORT-style flow diagram whenever available data is excluded, and require the authors to justify the proportion excluded.
 - Every exclusion branch must include reason and count.
 - Mark any cohort or performance figure carried over from a prior publication with an asterisk, footnote it as a historical comparison, and render it in a lighter shade than the present study's results.
 - Confirm all figure labels remain legible at print resolution and 100% scale.

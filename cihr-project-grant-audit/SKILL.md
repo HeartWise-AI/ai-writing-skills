@@ -96,12 +96,12 @@ Every **Specific Aim** — and every **sub-aim** (1A, 1B, 1C, 2A, 2B, etc.) — 
       - Are competing risks addressed if relevant? For prediction models, Fine-Gray subdistribution hazards are appropriate. For etiologic/causal aims, cause-specific hazards may be more informative. Verify the chosen approach matches the aim's purpose.
       - For exploratory analyses (PCA, dimension reduction, "we will also explore..."): is there a pre-specified stopping rule, multiple testing strategy, and acknowledgment that results are hypothesis-generating?
    d. **Sample size justified?**
-      - Is the events-per-variable rule applied (e.g., 10 EPV)?
+      - Is the events-per-variable ratio reported and justified with a cited sample-size method?
       - Is the assumed event rate cited with source?
       - Does the recruitment projection support the required N?
       - Is a worst-case scenario considered?
       - For sub-aims: is sample size separately justified (not just inherited from the parent aim)?
-      - For AI/deep learning sub-aims: is the training set size justified relative to model complexity? Is the number of events in the test set sufficient for reliable performance estimation (typically >50–100 events per TRIPOD-AI)? Flag when test sets have very few events.
+      - For AI/deep learning sub-aims: is the training set size justified relative to model complexity? Is the number of events in the test set reported and justified with a cited sample-size method for reliable performance estimation? Flag when test sets have very few events.
       - For recruitment feasibility projections: verify that the reference population (registry, clinic volume) matches the proposed study population. Extrapolations from registries with different disease populations should be flagged.
    e. **Literature-methods alignment?** (see Part G for full procedure)
       - Does the cited literature actually support the chosen methods and candidate predictors?
