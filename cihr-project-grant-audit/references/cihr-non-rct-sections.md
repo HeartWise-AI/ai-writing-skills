@@ -88,7 +88,7 @@ Non-RCT CIHR Project Grants (registry, cohort, prediction model, biobank, AI/tec
    - Pre-specified subgroups (sex, age, genotype, site)
    - Sensitivity analyses
 6. **Sample size / Feasibility**:
-   - Events-per-variable calculation (standard: 10 EPV)
+   - Events-per-variable ratio, reported and justified with a cited sample-size method
    - Assumed event rate (with citation)
    - Required sample size derivation
    - Recruitment timeline showing target is achievable

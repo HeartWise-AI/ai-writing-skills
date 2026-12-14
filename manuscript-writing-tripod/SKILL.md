@@ -54,10 +54,10 @@ Build these items into the first complete manuscript draft rather than saving th
 7. **Architecture and hyperparameter sensitivity**: Preselect one likely reviewer-challenged hyperparameter and run a short-schedule ablation when feasible, such as patch size, frame count, stride, learning-rate schedule, augmentation intensity, or encoder freeze ratio.
 8. **Failure-mode analysis**: Prepare a supplementary failure-mode panel with confusion matrices by clinically meaningful strata, calibration, representative false-positive and false-negative cases, and operator-vs-model concordance when relevant.
 9. **Unit of analysis clarity**: Add a Methods paragraph titled "Unit of analysis". State the unit for training, validation, evaluation, and reporting, and tag each Results subsection with its denominator.
-10. **Subgroup performance and fairness**: Include sex-stratified and age-stratified performance for classification papers. Add race, ethnicity, socioeconomic status, and disease-severity strata when available. If women are under 35% of the cohort, include a limitations sentence addressing underrepresentation and clinically relevant implications.
+10. **Subgroup performance and fairness**: Include sex-stratified and age-stratified performance for classification papers. Add race, ethnicity, socioeconomic status, and disease-severity strata when available. Report the proportion of women; if women are underrepresented relative to the target population, include a limitations sentence addressing underrepresentation and clinically relevant implications.
 11. **Statistical reporting and typography**: Use two decimals for AUROC and related headline metrics. Use "to" for ranges unless journal style requires otherwise. Use lowercase italic *p*, `mean (SD)`, Oxford commas, "compared with", and `n =` with spaces. Avoid `vs.`, `approx`, `i.e.`, and `e.g.` in polished text. Run `python manuscript-writing-tripod/scripts/typography_qc.py <draft.txt>` before submission.
 12. **Abbreviation discipline**: Define every abbreviation at first mention in each major section. Regex-audit all all-caps tokens of length 2 to 5 and require expansion near first use.
-13. **Figure clarity and CONSORT cohort flow**: Add a CONSORT-style flow when more than 20% of available data is excluded. Include reason and count for each exclusion branch. Check figure legibility at print resolution and 100% scale.
+13. **Figure clarity and CONSORT cohort flow**: Add a CONSORT-style flow whenever available data is excluded, and justify the proportion excluded. Include reason and count for each exclusion branch. Check figure legibility at print resolution and 100% scale.
 14. **Public code, data, and reproducibility**: If a public repository is provided, include a `dataset_creation/README.md` or equivalent with input schema, expected metadata, preprocessing steps, prompts used for label extraction, and validation procedures. Include the repository URL where journal policy allows.
 15. **Prospective evaluation and journal targeting**: State whether prospective deployment, prospective reader-study, or silent-mode evaluation data exist. If absent, treat this as a substantive limitation for top-tier general medical and digital-health journals.
 16. **Discordance versus decisions**: When comparing model output with clinician or operator decisions, report discordance rate and characterize discordant cases. Frame discordance as a signal for review or hypothesis generation, not proof that the model is right.
@@ -209,7 +209,7 @@ Results must mirror the Methods subsections in order.
 - Show missing data patterns and follow-up times
 - Report differences across demographic subgroups (Table 1)
 - Report denominators in every Results subsection
-- If more than 20% of available data is excluded, include a CONSORT-style flow diagram with explicit exclusion counts and reasons
+- If any available data is excluded, include a CONSORT-style flow diagram with explicit exclusion counts and reasons, and justify the proportion excluded
 
 ### Figures
 

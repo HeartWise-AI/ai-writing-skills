@@ -139,5 +139,4 @@ their PubMed author record.
 ## Related skills
 
 - `cihr-grant-writing` - drafting the application
-- `cihr-project-grant-audit` - scientific and internal-consistency audit of a non-RCT application
-- `cihr-protocol-audit` - the same for a clinical trial protocol
+- `cihr-project-grant-audit` - scientific and internal-consistency audit of a non-RCT application or a clinical trial protocol
